@@ -50,6 +50,8 @@ Dosyadaki bir modülü değiştirmek hazır `.xlam` dosyasını kendiliğinden g
 
 ## Belgeler
 
+- [HAMU Excel & Sheets TR-EN](https://github.com/huseyinavniuzun/HAMU-Tools/tree/main/notepad-plus-plus) — Notepad++’ta Türkçe ve İngilizce Excel ve Google E-Tablolar formüllerini renklendirir. [English guide](https://github.com/huseyinavniuzun/HAMU-Tools/tree/main/notepad-plus-plus#english)
+
 - [Kullanım rehberi](07_Documentation/Kullanim_Rehberi.md)
 - [Geliştirme rehberi](07_Documentation/Gelistirme_Rehberi.md)
 - [Hücre fonksiyonları](07_Documentation/HAMU_Hucre_Fonksiyonlari.md)
